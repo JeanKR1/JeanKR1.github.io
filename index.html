@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carlos Reyes — Desarrollador Full Stack Junior | React, Node.js y Django</title>
+  <meta name="description" content="Portafolio de Carlos Reyes, desarrollador Full Stack Junior en Santiago de Chile. Proyectos con React.js, Node.js/Express y Django, integración de IA y experiencia en SEO y AEO.">
+  <meta name="author" content="Carlos Fabián Reyes de la Fuente">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Carlos Reyes — Desarrollador Full Stack Junior">
+  <meta property="og:description" content="Portafolio de Carlos Reyes, desarrollador Full Stack Junior en Santiago de Chile. Proyectos con React.js, Node.js/Express y Django, integración de IA y experiencia en SEO y AEO.">
+  <meta property="og:locale" content="es_CL">
+  <meta name="twitter:card" content="summary">
+  <!-- Al publicar, agrega: <link rel="canonical" href="https://TU-DOMINIO/"> , <meta property="og:url" content="https://TU-DOMINIO/"> y <meta property="og:image" content="https://TU-DOMINIO/img/og.png"> -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23059669'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='white'%3ECR%3C/text%3E%3C/svg%3E">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Carlos Fabián Reyes de la Fuente","jobTitle":"Desarrollador Full Stack Junior","address":{"@type":"PostalAddress","addressLocality":"Santiago","addressCountry":"CL"},"alumniOf":{"@type":"CollegeOrUniversity","name":"INACAP"},"knowsAbout":["React.js","Node.js","Express","Django","Python","APIs REST","SEO","AEO","Inteligencia artificial"],"sameAs":["https://github.com/JeanKR1","https://www.linkedin.com/in/carlos-fabi%C3%A1n-reyes-de-la-fuente-72742625a/"]}
+  </script>
+  <script>(function(){var d=true;try{var s=localStorage.getItem('portfolio-theme');if(s==='light')d=false;else if(!s&&matchMedia('(prefers-color-scheme: light)').matches)d=false;}catch(e){}document.documentElement.classList.toggle('dark',d);})();</script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Inter,system-ui,-apple-system,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.sticky{position:sticky}.bottom-5{bottom:1.25rem}.right-5{right:1.25rem}.top-0{top:0}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1\.5{margin-bottom:.375rem}.mb-10{margin-bottom:2.5rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-10{margin-top:2.5rem}.mt-2{margin-top:.5rem}.mt-2\.5{margin-top:.625rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-16{height:4rem}.h-2{height:.5rem}.h-3\.5{height:.875rem}.h-4{height:1rem}.h-48{height:12rem}.h-5{height:1.25rem}.h-8{height:2rem}.w-10{width:2.5rem}.w-2{width:.5rem}.w-3\.5{width:.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-8{width:2rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-3xl{max-width:48rem}.max-w-5xl{max-width:64rem}.shrink-0{flex-shrink:0}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(.4,0,.6,1) infinite}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.gap-x-3{-moz-column-gap:.75rem;column-gap:.75rem}.gap-y-1{row-gap:.25rem}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.scroll-smooth{scroll-behavior:smooth}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-l-2{border-left-width:2px}.border-t{border-top-width:1px}.border-emerald-500{--tw-border-opacity:1;border-color:rgb(16 185 129/var(--tw-border-opacity,1))}.border-emerald-500\/20{border-color:rgba(16,185,129,.2)}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249/var(--tw-border-opacity,1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-200\/70{border-color:rgba(226,232,240,.7)}.border-slate-200\/80{border-color:rgba(226,232,240,.8)}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225/var(--tw-border-opacity,1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.bg-amber-500\/10{background-color:rgba(245,158,11,.1)}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235/var(--tw-bg-opacity,1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129/var(--tw-bg-opacity,1))}.bg-emerald-500\/10{background-color:rgba(16,185,129,.1)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105/var(--tw-bg-opacity,1))}.bg-indigo-500{--tw-bg-opacity:1;background-color:rgb(99 102 241/var(--tw-bg-opacity,1))}.bg-orange-500{--tw-bg-opacity:1;background-color:rgb(249 115 22/var(--tw-bg-opacity,1))}.bg-sky-500{--tw-bg-opacity:1;background-color:rgb(14 165 233/var(--tw-bg-opacity,1))}.bg-sky-500\/10{background-color:rgba(14,165,233,.1)}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/85{background-color:hsla(0,0%,100%,.85)}.object-cover{-o-object-fit:cover;object-fit:cover}.object-top{-o-object-position:top;object-position:top}.p-2{padding:.5rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-14{padding-top:3.5rem;padding-bottom:3.5rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-5{padding-bottom:1.25rem}.pl-3{padding-left:.75rem}.pt-2{padding-top:.5rem}.pt-4{padding-top:1rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-wider{letter-spacing:.05em}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6/var(--tw-text-opacity,1))}.text-emerald-500{--tw-text-opacity:1;color:rgb(16 185 129/var(--tw-text-opacity,1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105/var(--tw-text-opacity,1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87/var(--tw-text-opacity,1))}.text-sky-600{--tw-text-opacity:1;color:rgb(2 132 199/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-lg,.shadow-sm{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.blur{--tw-blur:blur(8px)}.blur,.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-filter{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-200{transition-duration:.2s}.selection\:bg-emerald-500\/30 ::-moz-selection{background-color:rgba(16,185,129,.3)}.selection\:bg-emerald-500\/30 ::selection{background-color:rgba(16,185,129,.3)}.selection\:bg-emerald-500\/30::-moz-selection{background-color:rgba(16,185,129,.3)}.selection\:bg-emerald-500\/30::selection{background-color:rgba(16,185,129,.3)}.hover\:border-emerald-500:hover{--tw-border-opacity:1;border-color:rgb(16 185 129/var(--tw-border-opacity,1))}.hover\:border-emerald-500\/60:hover{border-color:rgba(16,185,129,.6)}.hover\:bg-emerald-500:hover{--tw-bg-opacity:1;background-color:rgb(16 185 129/var(--tw-bg-opacity,1))}.hover\:bg-emerald-600:hover{--tw-bg-opacity:1;background-color:rgb(5 150 105/var(--tw-bg-opacity,1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.hover\:bg-slate-300:hover{--tw-bg-opacity:1;background-color:rgb(203 213 225/var(--tw-bg-opacity,1))}.hover\:text-emerald-500:hover{--tw-text-opacity:1;color:rgb(16 185 129/var(--tw-text-opacity,1))}.hover\:text-emerald-600:hover{--tw-text-opacity:1;color:rgb(5 150 105/var(--tw-text-opacity,1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.hover\:underline:hover{text-decoration-line:underline}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-emerald-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(16 185 129/var(--tw-ring-opacity,1))}.dark\:border-slate-700:is(.dark *){--tw-border-opacity:1;border-color:rgb(51 65 85/var(--tw-border-opacity,1))}.dark\:border-slate-800:is(.dark *){--tw-border-opacity:1;border-color:rgb(30 41 59/var(--tw-border-opacity,1))}.dark\:border-slate-800\/80:is(.dark *){border-color:rgba(30,41,59,.8)}.dark\:bg-emerald-600:is(.dark *){--tw-bg-opacity:1;background-color:rgb(5 150 105/var(--tw-bg-opacity,1))}.dark\:bg-slate-800:is(.dark *){--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.dark\:bg-slate-900:is(.dark *){--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.dark\:bg-slate-900\/50:is(.dark *){background-color:rgba(15,23,42,.5)}.dark\:bg-slate-900\/60:is(.dark *){background-color:rgba(15,23,42,.6)}.dark\:bg-slate-900\/70:is(.dark *){background-color:rgba(15,23,42,.7)}.dark\:bg-slate-950:is(.dark *){--tw-bg-opacity:1;background-color:rgb(2 6 23/var(--tw-bg-opacity,1))}.dark\:bg-slate-950\/60:is(.dark *){background-color:rgba(2,6,23,.6)}.dark\:bg-slate-950\/85:is(.dark *){background-color:rgba(2,6,23,.85)}.dark\:text-amber-400:is(.dark *){--tw-text-opacity:1;color:rgb(251 191 36/var(--tw-text-opacity,1))}.dark\:text-emerald-400:is(.dark *){--tw-text-opacity:1;color:rgb(52 211 153/var(--tw-text-opacity,1))}.dark\:text-sky-400:is(.dark *){--tw-text-opacity:1;color:rgb(56 189 248/var(--tw-text-opacity,1))}.dark\:text-slate-100:is(.dark *){--tw-text-opacity:1;color:rgb(241 245 249/var(--tw-text-opacity,1))}.dark\:text-slate-200:is(.dark *){--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.dark\:text-slate-300:is(.dark *){--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.dark\:text-slate-400:is(.dark *){--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.dark\:text-white:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.dark\:hover\:border-emerald-500:hover:is(.dark *){--tw-border-opacity:1;border-color:rgb(16 185 129/var(--tw-border-opacity,1))}.dark\:hover\:bg-slate-700:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(51 65 85/var(--tw-bg-opacity,1))}.dark\:hover\:bg-slate-900:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.dark\:hover\:text-emerald-400:hover:is(.dark *){--tw-text-opacity:1;color:rgb(52 211 153/var(--tw-text-opacity,1))}@media (min-width:640px){.sm\:col-span-2{grid-column:span 2/span 2}.sm\:inline{display:inline}.sm\:inline-flex{display:inline-flex}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-end{align-items:flex-end}.sm\:items-center{align-items:center}.sm\:self-center{align-self:center}.sm\:p-10{padding:2.5rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-24{padding-top:6rem;padding-bottom:6rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}}@media (min-width:768px){.md\:col-span-2{grid-column:span 2/span 2}.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (min-width:1024px){.lg\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}}</style>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    .glass-card {
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 antialiased selection:bg-emerald-500/30">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/85 dark:bg-slate-950/85 glass-card">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#inicio" class="font-bold text-lg tracking-tight flex items-center gap-2 text-slate-900 dark:text-white shrink-0">
+        <span class="w-8 h-8 rounded-lg bg-emerald-500 text-slate-950 flex items-center justify-center font-extrabold text-sm">CR</span>
+        <span class="hidden sm:inline">Carlos Reyes</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#experiencia" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Experiencia</a>
+        <a href="#proyectos" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Proyectos</a>
+        <a href="#tecnologias" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Tecnologías</a>
+        <a href="#educacion" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Educación</a>
+        <a href="#sobre-mi" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Sobre mí</a>
+        <a href="#contacto" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Contacto</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="themeToggle" type="button" aria-label="Cambiar tema" class="p-2 rounded-lg border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-900 text-slate-700 dark:text-slate-300 transition-colors">
+          <i id="themeIcon" data-lucide="sun" class="w-4 h-4"></i>
+        </button>
+        <a href="#contacto" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold transition-colors">
+          <span>Contactar</span>
+        </a>
+        <button id="mobileMenuBtn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu" class="md:hidden p-2 rounded-lg border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-900">
+          <i data-lucide="menu" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-3 space-y-2 text-sm font-medium">
+      <a href="#experiencia" class="mobile-nav-link block py-1.5 text-slate-700 dark:text-slate-300 hover:text-emerald-500">Experiencia</a>
+      <a href="#proyectos" class="mobile-nav-link block py-1.5 text-slate-700 dark:text-slate-300 hover:text-emerald-500">Proyectos</a>
+      <a href="#tecnologias" class="mobile-nav-link block py-1.5 text-slate-700 dark:text-slate-300 hover:text-emerald-500">Tecnologías</a>
+      <a href="#educacion" class="mobile-nav-link block py-1.5 text-slate-700 dark:text-slate-300 hover:text-emerald-500">Educación</a>
+      <a href="#sobre-mi" class="mobile-nav-link block py-1.5 text-slate-700 dark:text-slate-300 hover:text-emerald-500">Sobre mí</a>
+      <a href="#contacto" class="mobile-nav-link block py-1.5 text-slate-700 dark:text-slate-300 hover:text-emerald-500">Contacto</a>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6">
+
+    <!-- Hero Section -->
+    <section id="inicio" class="py-16 sm:py-24">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-700 dark:text-emerald-400 text-xs font-semibold mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span>Disponible para oportunidades Junior · Santiago, Chile</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
+          Carlos Fabián Reyes <span class="text-emerald-600 dark:text-emerald-400">de la Fuente</span>
+        </h1>
+        <p class="mt-3 text-xl sm:text-2xl font-semibold text-slate-700 dark:text-slate-300">
+          Desarrollador Full Stack Junior
+        </p>
+        <p class="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+          Construyo aplicaciones web con <strong class="text-slate-800 dark:text-slate-200 font-semibold">React.js</strong>, <strong class="text-slate-800 dark:text-slate-200 font-semibold">Node.js / Express</strong> y APIs REST (incluyendo <strong class="text-slate-800 dark:text-slate-200 font-semibold">Python / Django</strong> en proyectos de equipo), e integro modelos de IA. Enfocado en escribir código limpio y orientado a resolver problemas reales.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center gap-3">
+          <a href="#proyectos" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm transition-colors shadow-sm">
+            <i data-lucide="folder-git-2" class="w-4 h-4"></i>
+            <span>Ver proyectos</span>
+          </a>
+          <a href="https://github.com/JeanKR1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-emerald-500 dark:hover:border-emerald-500 text-slate-800 dark:text-slate-200 font-semibold text-sm transition-colors">
+            <i data-lucide="github" class="w-4 h-4"></i>
+            <span>GitHub (@JeanKR1)</span>
+          </a>
+          <a href="https://www.linkedin.com/in/carlos-fabi%C3%A1n-reyes-de-la-fuente-72742625a/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-emerald-500 dark:hover:border-emerald-500 text-slate-800 dark:text-slate-200 font-semibold text-sm transition-colors">
+            <i data-lucide="linkedin" class="w-4 h-4"></i>
+            <span>LinkedIn</span>
+          </a>
+          <a href="Carlos_Reyes_CV.pdf" download class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-emerald-500 dark:hover:border-emerald-500 text-slate-800 dark:text-slate-200 font-semibold text-sm transition-colors">
+            <i data-lucide="download" class="w-4 h-4"></i>
+            <span>Descargar CV</span>
+          </a>
+          <button id="copyEmailHero" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-emerald-500 dark:hover:border-emerald-500 text-slate-800 dark:text-slate-200 font-semibold text-sm transition-colors">
+            <i data-lucide="copy" class="w-4 h-4"></i>
+            <span>Copiar correo</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experiencia" class="py-14 border-t border-slate-200 dark:border-slate-800/80">
+      <div class="mb-8">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Experiencia</h2>
+        <p class="mt-1.5 text-sm sm:text-base text-slate-600 dark:text-slate-400">
+          Experiencia práctica aplicando desarrollo de software, IA y automatización.
+        </p>
+      </div>
+
+      <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/70 p-6 sm:p-8 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5 border-b border-slate-100 dark:border-slate-800">
+          <div>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 mb-2">
+              Práctica Profesional
+            </span>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white">Lecaros Group</h3>
+            <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">Desarrollo de software e IA · Trabajo en entorno Azure DevOps</p>
+          </div>
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-300 self-start sm:self-center">
+            <i data-lucide="calendar" class="w-3.5 h-3.5 text-emerald-500"></i>
+            <span>Sep 2026 – Nov 2026</span>
+          </div>
+        </div>
+
+                <!-- TODO: agrega aquí el stack de "Actas de Entrega" y cifras reales (tiempo ahorrado, nº de usuarios) -->
+        <ul class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-slate-600 dark:text-slate-300">
+          <li class="sm:col-span-2 flex items-start gap-2.5 p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800/80">
+            <i data-lucide="file-check-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i>
+            <div>
+              <strong class="block text-slate-900 dark:text-white font-semibold">Proyecto "Actas de Entrega"</strong>
+              <span class="text-xs text-slate-600 dark:text-slate-400">Sistema que integra los módulos de Inventario y Usuarios. Antes el acta se hacía de forma manual; ahora se descarga con un botón desde Inventario y el equipo de TI sigue usándolo.</span>
+            </div>
+          </li>
+          <li class="flex items-start gap-2.5 p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800/80">
+            <i data-lucide="search-check" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i>
+            <div>
+              <strong class="block text-slate-900 dark:text-white font-semibold">Manejo de SEO y AEO</strong>
+              <span class="text-xs text-slate-600 dark:text-slate-400">SEO: posicionamiento en buscadores. AEO: contenido estructurado para que asistentes de IA lo entiendan y lo citen como respuesta. Trabajado en WordPress y HubSpot.</span>
+            </div>
+          </li>
+          <li class="flex items-start gap-2.5 p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800/80">
+            <i data-lucide="sparkles" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i>
+            <div>
+              <strong class="block text-slate-900 dark:text-white font-semibold">Uso de IA con Claude Code</strong>
+              <span class="text-xs text-slate-600 dark:text-slate-400">Desarrollo asistido por inteligencia artificial mediante Claude Code.</span>
+            </div>
+          </li>
+          <li class="flex items-start gap-2.5 p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800/80">
+            <i data-lucide="wrench" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i>
+            <div>
+              <strong class="block text-slate-900 dark:text-white font-semibold">Creación de tools con MCP</strong>
+              <span class="text-xs text-slate-600 dark:text-slate-400">Diseño e implementación de herramientas personalizadas a través de Model Context Protocol (MCP).</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="proyectos" class="py-14 border-t border-slate-200 dark:border-slate-800/80">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Proyectos Destacados</h2>
+          <p class="mt-1.5 text-sm sm:text-base text-slate-600 dark:text-slate-400">
+            Aplicaciones Full Stack desarrolladas y publicadas en GitHub.
+          </p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div id="projectFilters" class="flex flex-wrap gap-2" role="group" aria-label="Filtrar proyectos">
+          <button type="button" data-filter="all" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 text-white transition-colors">Todos (<span id="countAll">3</span>)</button>
+          <button type="button" data-filter="fullstack" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-slate-700 transition-colors">Full Stack</button>
+          <button type="button" data-filter="python" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-slate-700 transition-colors">Python</button>
+          <button type="button" data-filter="js" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-slate-700 transition-colors">JavaScript / React</button>
+        </div>
+      </div>
+
+      <!-- Featured Grid -->
+      <div id="featuredGrid" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        
+        <article class="flex flex-col justify-between p-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/70 hover:border-emerald-500/60 transition-colors shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-400">Proyecto en equipo (Adi-ahilin &amp; JeanKR1)</span>
+              <a href="https://github.com/Adi-ahilin/gestion_tickets" target="_blank" rel="noopener noreferrer" aria-label="Abrir repositorio Sistema de Gestión de Tickets con validación QR" class="text-slate-400 hover:text-emerald-500 transition-colors">
+                <i data-lucide="external-link" class="w-4 h-4"></i>
+              </a>
+            </div>
+            <div class="mb-4 overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-800"><img src="img/gestion-tickets.png" alt="Captura de Sistema de Gestión de Tickets con validación QR" loading="lazy" class="w-full h-48 object-cover object-top" onerror="this.parentElement.remove()"></div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white">Sistema de Gestión de Tickets con validación QR</h3>
+            <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Solución integral para la Academia de Danza que automatiza la reserva de entradas, administración de ventas y validación de acceso en puerta mediante códigos QR.</p>
+            <p class="mt-3 text-sm text-slate-700 dark:text-slate-300 border-l-2 border-emerald-500 pl-3"><strong class="font-semibold text-slate-900 dark:text-white">Mi aporte:</strong> Desarrollé el frontend en React.js (Bootstrap y CSS Modules) y su integración con la API REST de Django mediante Fetch API. El backend (Django, DRF y SQLite) lo desarrolló el equipo.</p>
+            <ul class="mt-4 space-y-1.5 text-sm text-slate-600 dark:text-slate-400">
+              <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i><span>Portal de compra en 3 pasos con cálculo automático de precios según fecha (preventa).</span></li><li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i><span>Panel administrativo con métricas en tiempo real (ingresos, tickets vendidos, disponibilidad) y gestión de pagos.</span></li><li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i><span>Escáner de validación QR para control de acceso el día del evento, detectando tickets usados o inválidos.</span></li><li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i><span>Seguridad en el backend del equipo: UUIDs para órdenes y hashes únicos por cada ticket individual.</span></li>
+            </ul>
+
+            <!-- Language Bar -->
+            <div class="mt-4">
+              <div class="h-2 w-full rounded-full overflow-hidden flex bg-slate-200 dark:bg-slate-800">
+                <div class="bg-amber-400" style="width: 49.8%" title="JavaScript 49.8%"></div><div class="bg-sky-500" style="width: 25.1%" title="Python 25.1%"></div><div class="bg-indigo-500" style="width: 21.8%" title="CSS 21.8%"></div><div class="bg-orange-500" style="width: 2.3%" title="HTML 2.3%"></div><div class="bg-blue-600" style="width: 1%" title="TypeScript 1%"></div>
+              </div>
+              <div class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-slate-600 dark:text-slate-400">
+                
+                  <span class="inline-flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+                    <span>JavaScript 49.8%</span>
+                  </span>
+                
+                  <span class="inline-flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-sky-500"></span>
+                    <span>Python 25.1%</span>
+                  </span>
+                
+                  <span class="inline-flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-indigo-500"></span>
+                    <span>CSS 21.8%</span>
+                  </span>
+                
+                  <span class="inline-flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-orange-500"></span>
+                    <span>HTML 2.3%</span>
+                  </span>
+                
+                  <span class="inline-flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-blue-600"></span>
+                    <span>TypeScript 1%</span>
+                  </span>
+                
+              </div>
+            </div>
+
+            <!-- Tech Tags -->
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">React.js</span><span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Bootstrap</span><span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">CSS Modules</span><span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Python 3</span><span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Django</span><span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Django REST Framework</span><span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">SQLite</span>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-3">
+            <span></span>
+            <a href="https://github.com/Adi-ahilin/gestion_tickets" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-emerald-600 hover:text-white text-xs font-semibold transition-colors">
+              <i data-lucide="github" class="w-3.5 h-3.5"></i>
+              <span>Código</span>
+            </a>
+          </div>
+        </article>
+      
+        <article class="flex flex-col justify-between p-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/70 hover:border-emerald-500/60 transition-colors shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-400">Full Stack · Proyecto personal</span>
+              <a href="https://github.com/JeanKR1/App_notas" target="_blank" rel="noopener noreferrer" aria-label="Abrir repositorio Smart Notes App — Full Stack con IA" class="text-slate-400 hover:text-emerald-500 transition-colors">
+                <i data-lucide="external-link" class="w-4 h-4"></i>
+              </a>
+            </div>
+            <div class="mb-4 overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-800"><img src="img/app-notas.png" alt="Captura de Smart Notes App — Full Stack con IA" loading="lazy" class="w-full h-48 object-cover object-top" onerror="this.parentElement.remove()"></div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white">Smart Notes App — Full Stack con IA</h3>
+            <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Aplicación de gestión de notas diseñada para estudiantes y potenciada con Google Gemini para mejorar la productividad académica mediante arquitectura cliente-servidor.</p>
+            <p class="mt-3 text-sm text-slate-700 dark:text-slate-300 border-l-2 border-emerald-500 pl-3"><strong class="font-semibold text-slate-900 dark:text-white">Mi aporte:</strong> Diseñé y desarrollé el frontend en React.js y el backend en Node.js/Express que se conecta a la API de Gemini.</p>
+            <ul class="mt-4 space-y-1.5 text-sm text-slate-600 dark:text-slate-400">
+              <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i><span>Creación, edición y visualización de notas académicas en tiempo real.</span></li><li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i><span>Resumen automático con IA para sintetizar contenidos extensos.</span></li><li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i><span>Corrección ortográfica inteligente para optimizar gramática y fluidez.</span></li><li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i><span>Sugerencia automática de etiquetas (Redes, Cálculo, TI) analizando el contenido.</span></li>
+            </ul>
+
+            <!-- Language Bar -->
+            <div class="mt-4">
+              <div class="h-2 w-full rounded-full overflow-hidden flex bg-slate-200 dark:bg-slate-800">
+                <div class="bg-amber-400" style="width: 61.7%" title="JavaScript 61.7%"></div><div class="bg-indigo-500" style="width: 37.3%" title="CSS 37.3%"></div><div class="bg-orange-500" style="width: 1%" title="HTML 1%"></div>
+              </div>
+              <div class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-slate-600 dark:text-slate-400">
+                
+                  <span class="inline-flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+                    <span>JavaScript 61.7%</span>
+                  </span>
+                
+                  <span class="inline-flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-indigo-500"></span>
+                    <span>CSS 37.3%</span>
+                  </span>
+                
+                  <span class="inline-flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-orange-500"></span>
+                    <span>HTML 1%</span>
+                  </span>
+                
+              </div>
+            </div>
+
+            <!-- Tech Tags -->
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">React.js</span><span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">JavaScript (ES6+)</span><span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">CSS3</span><span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Node.js</span><span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Express</span><span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Google GenAI SDK (Gemini 3 Flash)</span><span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">CORS</span>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-3">
+            <span></span>
+            <a href="https://github.com/JeanKR1/App_notas" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-emerald-600 hover:text-white text-xs font-semibold transition-colors">
+              <i data-lucide="github" class="w-3.5 h-3.5"></i>
+              <span>Código</span>
+            </a>
+          </div>
+        </article>
+      
+      </div>
+
+      <!-- Other Repos -->
+      <div id="otherReposWrapper" class="mt-10">
+        <h3 class="text-sm font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-4">Otros repositorios en GitHub</h3>
+        <div id="otherReposGrid" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          
+          <a href="https://github.com/JeanKR1/concesionaria_vehiculos" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 hover:border-emerald-500/60 transition-colors flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-semibold text-sm text-slate-900 dark:text-white truncate">concesionaria_vehiculos</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 shrink-0">Python</span>
+              </div>
+              <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400">Laboratorio universitario: sistema de concesionaria en Python aplicando POO (herencia, polimorfismo y encapsulamiento).</p>
+            </div>
+          </a>
+        
+        </div>
+      </div>
+
+      <div id="emptyFilterState" class="hidden py-12 text-center text-slate-600 dark:text-slate-400">
+        No hay proyectos en esta categoría.
+      </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="tecnologias" class="py-14 border-t border-slate-200 dark:border-slate-800/80">
+      <div class="mb-8">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Stack Tecnológico</h2>
+        <p class="mt-1.5 text-sm sm:text-base text-slate-600 dark:text-slate-400">
+          Herramientas y lenguajes aplicados en mis repositorios y proyectos.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60">
+          <div class="w-10 h-10 rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400 flex items-center justify-center mb-4">
+            <i data-lucide="layout" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900 dark:text-white mb-3">Frontend</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">React.js</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">JavaScript (ES6+)</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">HTML5 & CSS3</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Bootstrap</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">CSS Modules</span>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-4">
+            <i data-lucide="server" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900 dark:text-white mb-3">Backend & APIs</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Python 3</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Django & DRF</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Node.js</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Express</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Fetch API / REST</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Google GenAI SDK</span>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60">
+          <div class="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center mb-4">
+            <i data-lucide="database" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900 dark:text-white mb-3">Datos & Herramientas</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">SQLite</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Git & GitHub</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Validación QR</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">UUIDs & Hashing</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">CORS & Dotenv</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">MCP (Model Context Protocol)</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Claude Code</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">SEO & AEO</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Dart (móvil)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="educacion" class="py-14 border-t border-slate-200 dark:border-slate-800/80">
+      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Educación</h2>
+      <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="flex items-start gap-3 p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/70 shadow-sm">
+          <i data-lucide="graduation-cap" class="w-5 h-5 text-emerald-500 mt-0.5 shrink-0"></i>
+          <div>
+            <h3 class="font-semibold text-slate-900 dark:text-white">Ingeniería en Informática</h3>
+            <p class="mt-0.5 text-sm text-slate-600 dark:text-slate-400">INACAP · 2026 – En curso</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/70 shadow-sm">
+          <i data-lucide="graduation-cap" class="w-5 h-5 text-emerald-500 mt-0.5 shrink-0"></i>
+          <div>
+            <h3 class="font-semibold text-slate-900 dark:text-white">Analista Programador</h3>
+            <p class="mt-0.5 text-sm text-slate-600 dark:text-slate-400">INACAP · 2024 – 2026 · Egresado</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre-mi" class="py-14 border-t border-slate-200 dark:border-slate-800/80">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Sobre mí</h2>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Enfoque técnico y búsqueda laboral</p>
+        </div>
+        <div class="md:col-span-2 space-y-4 text-slate-600 dark:text-slate-300 leading-relaxed">
+          <p>
+            Soy desarrollador orientado al área de informática en busca de mi primera oportunidad profesional como <strong class="text-slate-900 dark:text-white">Desarrollador Junior</strong>. Me motiva construir aplicaciones completas de principio a fin, cuidando tanto la experiencia de usuario como la lógica y seguridad del servidor.
+          </p>
+          <p>
+            En mis proyectos he trabajado con arquitecturas desacopladas: conecto interfaces en <strong class="text-slate-900 dark:text-white">React.js</strong> con APIs REST, tanto consumiendo una API en <strong class="text-slate-900 dark:text-white">Django</strong> en un proyecto de equipo como construyendo la mía con <strong class="text-slate-900 dark:text-white">Node.js y Express</strong>, e integrando modelos de IA (Gemini).
+          </p>
+          <p>
+            Antes de dedicarme al desarrollo trabajé en atención al cliente, call center y monitoreo en telecomunicaciones, servicios financieros y retail. Esa experiencia me dio trato con usuarios reales, manejo de presión y comunicación clara, que hoy aplico para entender requisitos y explicar decisiones técnicas.
+          </p>
+          <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+              <span>Trabajo colaborativo con Git y GitHub</span>
+            </div>
+            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+              <span>APIs REST y arquitectura desacoplada</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-14 border-t border-slate-200 dark:border-slate-800/80 mb-10">
+      <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/70 p-6 sm:p-10">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Conversemos</h2>
+            <p class="mt-2 text-slate-600 dark:text-slate-400 text-sm sm:text-base">
+              ¿Buscas un desarrollador junior con ganas de aportar y seguir aprendiendo? Puedes escribirme directamente por correo o conectar en LinkedIn y GitHub.
+            </p>
+
+            <div class="mt-6 space-y-3">
+              <div class="flex items-center justify-between gap-3 p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
+                <div class="flex items-center gap-3 min-w-0">
+                  <i data-lucide="mail" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                  <span class="text-sm font-medium truncate">carlos.fabiaan.reyes@gmail.com</span>
+                </div>
+                <button id="copyEmailContact" type="button" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-200 dark:bg-slate-800 hover:bg-emerald-600 hover:text-white transition-colors shrink-0">
+                  Copiar
+                </button>
+              </div>
+
+              <a href="https://www.linkedin.com/in/carlos-fabi%C3%A1n-reyes-de-la-fuente-72742625a/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 hover:border-emerald-500 transition-colors">
+                <div class="flex items-center gap-3">
+                  <i data-lucide="linkedin" class="w-4 h-4 text-emerald-500"></i>
+                  <span class="text-sm font-medium">LinkedIn — Carlos Fabián Reyes</span>
+                </div>
+                <i data-lucide="external-link" class="w-4 h-4 text-slate-400"></i>
+              </a>
+
+              <a href="https://github.com/JeanKR1" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 hover:border-emerald-500 transition-colors">
+                <div class="flex items-center gap-3">
+                  <i data-lucide="github" class="w-4 h-4 text-emerald-500"></i>
+                  <span class="text-sm font-medium">GitHub — @JeanKR1</span>
+                </div>
+                <i data-lucide="external-link" class="w-4 h-4 text-slate-400"></i>
+              </a>
+            </div>
+          </div>
+
+          <form id="contactForm" class="space-y-4">
+            <div>
+              <label for="senderName" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-1.5">Tu nombre</label>
+              <input id="senderName" type="text" required placeholder="Ej. Camila González" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+            </div>
+            <div>
+              <label for="senderSubject" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-1.5">Asunto</label>
+              <input id="senderSubject" type="text" required placeholder="Ej. Entrevista Desarrollador Junior" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+            </div>
+            <div>
+              <label for="senderMessage" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-1.5">Mensaje</label>
+              <textarea id="senderMessage" rows="3" required placeholder="Cuéntame sobre la oportunidad o el equipo..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"></textarea>
+            </div>
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm transition-colors">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              <span>Abrir app de correo</span>
+            </button>
+            <button type="button" id="openGmail" class="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 hover:border-emerald-500 text-slate-800 dark:text-slate-200 font-semibold text-sm transition-colors">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+              <span>Abrir en Gmail</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 dark:border-slate-800/80 py-8 text-center text-xs text-slate-600 dark:text-slate-400">
+    <p>© 2026 Carlos Fabián Reyes de la Fuente · Desarrollado con HTML, Tailwind CSS y JavaScript</p>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 px-4 py-3 rounded-xl bg-slate-900 dark:bg-emerald-600 text-white text-sm font-medium shadow-lg flex items-center gap-2">
+    <i data-lucide="check" class="w-4 h-4"></i>
+    <span id="toastText"></span>
+  </div>
+
+  <script>
+    const EMAIL = 'carlos.fabiaan.reyes@gmail.com';
+
+    const FEATURED_PROJECTS = [
+      {
+        id: 'gestion-tickets',
+        title: 'Sistema de Gestión de Tickets con validación QR',
+        badge: 'Proyecto en equipo (Adi-ahilin & JeanKR1)',
+        aporte: 'Desarrollé el frontend en React.js (Bootstrap y CSS Modules) y su integración con la API REST de Django mediante Fetch API. El backend (Django, DRF y SQLite) lo desarrolló el equipo.',
+        media: 'img/gestion-tickets.png',
+        demoUrl: '',
+        categories: ['fullstack', 'python', 'js'],
+        repoUrl: 'https://github.com/Adi-ahilin/gestion_tickets',
+        summary: 'Solución integral para la Academia de Danza que automatiza la reserva de entradas, administración de ventas y validación de acceso en puerta mediante códigos QR.',
+        stack: ['React.js', 'Bootstrap', 'CSS Modules', 'Python 3', 'Django', 'Django REST Framework', 'SQLite'],
+        languages: [
+          { name: 'JavaScript', pct: 49.8, color: 'bg-amber-400' },
+          { name: 'Python', pct: 25.1, color: 'bg-sky-500' },
+          { name: 'CSS', pct: 21.8, color: 'bg-indigo-500' },
+          { name: 'HTML', pct: 2.3, color: 'bg-orange-500' },
+          { name: 'TypeScript', pct: 1.0, color: 'bg-blue-600' }
+        ],
+        highlights: [
+          'Portal de compra en 3 pasos con cálculo automático de precios según fecha (preventa).',
+          'Panel administrativo con métricas en tiempo real (ingresos, tickets vendidos, disponibilidad) y gestión de pagos.',
+          'Escáner de validación QR para control de acceso el día del evento, detectando tickets usados o inválidos.',
+          'Seguridad en el backend del equipo: UUIDs para órdenes y hashes únicos por cada ticket individual.'
+        ]
+      },
+      {
+        id: 'app-notas',
+        title: 'Smart Notes App — Full Stack con IA',
+        badge: 'Full Stack · Proyecto personal',
+        aporte: 'Diseñé y desarrollé el frontend en React.js y el backend en Node.js/Express que se conecta a la API de Gemini.',
+        media: 'img/app-notas.png',
+        demoUrl: '',
+        categories: ['fullstack', 'js'],
+        repoUrl: 'https://github.com/JeanKR1/App_notas',
+        summary: 'Aplicación de gestión de notas diseñada para estudiantes y potenciada con Google Gemini para mejorar la productividad académica mediante arquitectura cliente-servidor.',
+        stack: ['React.js', 'JavaScript (ES6+)', 'CSS3', 'Node.js', 'Express', 'Google GenAI SDK (Gemini 3 Flash)', 'CORS'],
+        languages: [
+          { name: 'JavaScript', pct: 61.7, color: 'bg-amber-400' },
+          { name: 'CSS', pct: 37.3, color: 'bg-indigo-500' },
+          { name: 'HTML', pct: 1.0, color: 'bg-orange-500' }
+        ],
+        highlights: [
+          'Creación, edición y visualización de notas académicas en tiempo real.',
+          'Resumen automático con IA para sintetizar contenidos extensos.',
+          'Corrección ortográfica inteligente para optimizar gramática y fluidez.',
+          'Sugerencia automática de etiquetas (Redes, Cálculo, TI) analizando el contenido.'
+        ]
+      }
+    ];
+
+    const OTHER_REPOS = [
+      {
+        id: 'concesionaria',
+        name: 'concesionaria_vehiculos',
+        lang: 'Python',
+        categories: ['python'],
+        url: 'https://github.com/JeanKR1/concesionaria_vehiculos',
+        desc: 'Laboratorio universitario: sistema de concesionaria en Python aplicando POO (herencia, polimorfismo y encapsulamiento).'
+      }
+    ];
+
+    let activeFilter = 'all';
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const toastText = document.getElementById('toastText');
+      toastText.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2800);
+    }
+
+    function copyEmail() {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(EMAIL)
+          .then(() => showToast('Correo copiado: ' + EMAIL))
+          .catch(() => fallbackCopy(EMAIL));
+      } else {
+        fallbackCopy(EMAIL);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('Correo copiado: ' + text);
+      } catch (err) {
+        showToast('Correo: ' + text);
+      }
+      document.body.removeChild(ta);
+    }
+
+    function applyTheme(isDark, persist) {
+      const html = document.documentElement;
+      const icon = document.getElementById('themeIcon');
+      if (isDark) {
+        html.classList.add('dark');
+        icon.setAttribute('data-lucide', 'sun');
+      } else {
+        html.classList.remove('dark');
+        icon.setAttribute('data-lucide', 'moon');
+      }
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+      if (persist) {
+        try { localStorage.setItem('portfolio-theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      }
+    }
+
+    function initTheme() {
+      applyTheme(document.documentElement.classList.contains('dark'), false);
+    }
+
+    function renderProjects() {
+      document.getElementById('countAll').textContent = FEATURED_PROJECTS.length + OTHER_REPOS.length;
+      const featuredGrid = document.getElementById('featuredGrid');
+      const otherGrid = document.getElementById('otherReposGrid');
+      const otherWrapper = document.getElementById('otherReposWrapper');
+      const emptyState = document.getElementById('emptyFilterState');
+
+      const filteredFeatured = FEATURED_PROJECTS.filter(p =>
+        activeFilter === 'all' || p.categories.includes(activeFilter)
+      );
+      const filteredOther = OTHER_REPOS.filter(r =>
+        activeFilter === 'all' || r.categories.includes(activeFilter)
+      );
+
+      featuredGrid.innerHTML = filteredFeatured.map(p => `
+        <article class="flex flex-col justify-between p-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/70 hover:border-emerald-500/60 transition-colors shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-400">${p.badge}</span>
+              <a href="${p.repoUrl}" target="_blank" rel="noopener noreferrer" aria-label="Abrir repositorio ${p.title}" class="text-slate-400 hover:text-emerald-500 transition-colors">
+                <i data-lucide="external-link" class="w-4 h-4"></i>
+              </a>
+            </div>
+            ${p.media ? `<div class="mb-4 overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-800"><img src="${p.media}" alt="Captura de ${p.title}" loading="lazy" class="w-full h-48 object-cover object-top" onerror="this.parentElement.remove()"></div>` : ''}
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white">${p.title}</h3>
+            <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">${p.summary}</p>
+            ${p.aporte ? `<p class="mt-3 text-sm text-slate-700 dark:text-slate-300 border-l-2 border-emerald-500 pl-3"><strong class="font-semibold text-slate-900 dark:text-white">Mi aporte:</strong> ${p.aporte}</p>` : ''}
+            <ul class="mt-4 space-y-1.5 text-sm text-slate-600 dark:text-slate-400">
+              ${p.highlights.map(h => `<li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i><span>${h}</span></li>`).join('')}
+            </ul>
+
+            <!-- Language Bar -->
+            <div class="mt-4">
+              <div class="h-2 w-full rounded-full overflow-hidden flex bg-slate-200 dark:bg-slate-800">
+                ${p.languages.map(l => `<div class="${l.color}" style="width: ${l.pct}%" title="${l.name} ${l.pct}%"></div>`).join('')}
+              </div>
+              <div class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-slate-600 dark:text-slate-400">
+                ${p.languages.map(l => `
+                  <span class="inline-flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full ${l.color}"></span>
+                    <span>${l.name} ${l.pct}%</span>
+                  </span>
+                `).join('')}
+              </div>
+            </div>
+
+            <!-- Tech Tags -->
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              ${p.stack.map(t => `<span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">${t}</span>`).join('')}
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-3">
+            ${p.demoUrl ? `<a href="${p.demoUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-600 dark:text-emerald-400 hover:underline"><i data-lucide="external-link" class="w-4 h-4"></i><span>Ver demo</span></a>` : '<span></span>'}
+            <a href="${p.repoUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-emerald-600 hover:text-white text-xs font-semibold transition-colors">
+              <i data-lucide="github" class="w-3.5 h-3.5"></i>
+              <span>Código</span>
+            </a>
+          </div>
+        </article>
+      `).join('');
+
+      if (filteredOther.length > 0) {
+        otherWrapper.classList.remove('hidden');
+        otherGrid.innerHTML = filteredOther.map(r => `
+          <a href="${r.url}" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 hover:border-emerald-500/60 transition-colors flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-semibold text-sm text-slate-900 dark:text-white truncate">${r.name}</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 shrink-0">${r.lang}</span>
+              </div>
+              <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400">${r.desc}</p>
+            </div>
+          </a>
+        `).join('');
+      } else {
+        otherWrapper.classList.add('hidden');
+      }
+
+      if (filteredFeatured.length === 0 && filteredOther.length === 0) {
+        emptyState.classList.remove('hidden');
+      } else {
+        emptyState.classList.add('hidden');
+      }
+
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initTheme();
+      if (!document.getElementById('featuredGrid').children.length) renderProjects();
+      else if (window.lucide) window.lucide.createIcons();
+
+      document.getElementById('themeToggle').addEventListener('click', () => {
+        const isCurrentlyDark = document.documentElement.classList.contains('dark');
+        applyTheme(!isCurrentlyDark, true);
+      });
+
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      mobileMenuBtn.addEventListener('click', () => {
+        const open = !mobileMenu.classList.toggle('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', String(open));
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => { mobileMenu.classList.add('hidden'); mobileMenuBtn.setAttribute('aria-expanded', 'false'); });
+      });
+
+      document.getElementById('copyEmailHero').addEventListener('click', copyEmail);
+      document.getElementById('copyEmailContact').addEventListener('click', copyEmail);
+
+      document.getElementById('projectFilters').addEventListener('click', (e) => {
+        const btn = e.target.closest('.filter-btn');
+        if (!btn) return;
+        activeFilter = btn.dataset.filter;
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.className = 'filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-slate-700 transition-colors';
+        });
+        btn.className = 'filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 text-white transition-colors';
+        renderProjects();
+      });
+
+      document.getElementById('contactForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('senderName').value.trim();
+        const subject = document.getElementById('senderSubject').value.trim();
+        const message = document.getElementById('senderMessage').value.trim();
+        const body = `Hola Carlos,\n\nSoy ${name}.\n\n${message}`;
+        const mailtoUrl = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        window.location.href = mailtoUrl;
+        showToast('Abriendo tu cliente de correo...');
+      });
+
+      document.getElementById('openGmail').addEventListener('click', () => {
+        const form = document.getElementById('contactForm');
+        if (!form.reportValidity()) return;
+        const name = document.getElementById('senderName').value.trim();
+        const subject = document.getElementById('senderSubject').value.trim();
+        const message = document.getElementById('senderMessage').value.trim();
+        const body = `Hola Carlos,\n\nSoy ${name}.\n\n${message}`;
+        window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=${EMAIL}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`, '_blank', 'noopener');
+      });
+    });
+  </script>
+</body>
+</html>
