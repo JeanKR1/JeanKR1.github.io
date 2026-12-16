@@ -209,7 +209,6 @@
                 <i data-lucide="external-link" class="w-4 h-4"></i>
               </a>
             </div>
-            <div class="mb-4 overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-800"><img src="img/gestion-tickets.png" alt="Captura de Sistema de Gestión de Tickets con validación QR" loading="lazy" class="w-full h-48 object-cover object-top" onerror="this.parentElement.remove()"></div>
             <h3 class="text-xl font-bold text-slate-900 dark:text-white">Sistema de Gestión de Tickets con validación QR</h3>
             <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Solución integral para la Academia de Danza que automatiza la reserva de entradas, administración de ventas y validación de acceso en puerta mediante códigos QR.</p>
             <p class="mt-3 text-sm text-slate-700 dark:text-slate-300 border-l-2 border-emerald-500 pl-3"><strong class="font-semibold text-slate-900 dark:text-white">Mi aporte:</strong> Desarrollé el frontend en React.js (Bootstrap y CSS Modules) y su integración con la API REST de Django mediante Fetch API. El backend (Django, DRF y SQLite) lo desarrolló el equipo.</p>
@@ -275,7 +274,6 @@
                 <i data-lucide="external-link" class="w-4 h-4"></i>
               </a>
             </div>
-            <div class="mb-4 overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-800"><img src="img/app-notas.png" alt="Captura de Smart Notes App — Full Stack con IA" loading="lazy" class="w-full h-48 object-cover object-top" onerror="this.parentElement.remove()"></div>
             <h3 class="text-xl font-bold text-slate-900 dark:text-white">Smart Notes App — Full Stack con IA</h3>
             <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Aplicación de gestión de notas diseñada para estudiantes y potenciada con Google Gemini para mejorar la productividad académica mediante arquitectura cliente-servidor.</p>
             <p class="mt-3 text-sm text-slate-700 dark:text-slate-300 border-l-2 border-emerald-500 pl-3"><strong class="font-semibold text-slate-900 dark:text-white">Mi aporte:</strong> Diseñé y desarrollé el frontend en React.js y el backend en Node.js/Express que se conecta a la API de Gemini.</p>
@@ -544,7 +542,6 @@
         title: 'Sistema de Gestión de Tickets con validación QR',
         badge: 'Proyecto en equipo (Adi-ahilin & JeanKR1)',
         aporte: 'Desarrollé el frontend en React.js (Bootstrap y CSS Modules) y su integración con la API REST de Django mediante Fetch API. El backend (Django, DRF y SQLite) lo desarrolló el equipo.',
-        media: 'img/gestion-tickets.png',
         demoUrl: '',
         categories: ['fullstack', 'python', 'js'],
         repoUrl: 'https://github.com/Adi-ahilin/gestion_tickets',
@@ -569,7 +566,6 @@
         title: 'Smart Notes App — Full Stack con IA',
         badge: 'Full Stack · Proyecto personal',
         aporte: 'Diseñé y desarrollé el frontend en React.js y el backend en Node.js/Express que se conecta a la API de Gemini.',
-        media: 'img/app-notas.png',
         demoUrl: '',
         categories: ['fullstack', 'js'],
         repoUrl: 'https://github.com/JeanKR1/App_notas',
@@ -684,7 +680,6 @@
                 <i data-lucide="external-link" class="w-4 h-4"></i>
               </a>
             </div>
-            ${p.media ? `<div class="mb-4 overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-800"><img src="${p.media}" alt="Captura de ${p.title}" loading="lazy" class="w-full h-48 object-cover object-top" onerror="this.parentElement.remove()"></div>` : ''}
             <h3 class="text-xl font-bold text-slate-900 dark:text-white">${p.title}</h3>
             <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">${p.summary}</p>
             ${p.aporte ? `<p class="mt-3 text-sm text-slate-700 dark:text-slate-300 border-l-2 border-emerald-500 pl-3"><strong class="font-semibold text-slate-900 dark:text-white">Mi aporte:</strong> ${p.aporte}</p>` : ''}
